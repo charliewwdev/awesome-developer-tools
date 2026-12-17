@@ -11,7 +11,7 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 - [Database Tools (69)](#database-tools)
 - [Design-to-Code & Frontend Tools (49)](#design-to-code--frontend-tools)
 - [Documentation (39)](#documentation)
-- [Infrastructure & DevOps (90)](#infrastructure--devops)
+- [Infrastructure & DevOps (91)](#infrastructure--devops)
 - [Local Development & Environments (45)](#local-development--environments)
 - [Observability & Debugging (75)](#observability--debugging)
 - [Security & Secrets (62)](#security--secrets)
@@ -366,6 +366,7 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 ## Infrastructure & DevOps
 
 - [Ansible](https://www.redhat.com/en/ansible-collaborative) - Agentless automation tool for configuration and application deployment. ([Read more](/details/ansible.md)) `Open Source`
+- [AnyShare](https://anyshare.ai/) - Publishes a file, a folder or a .zip at a public link. A folder with an index.html is served as a static site, and PDFs, Markdown, JSON, CSV and code get their own viewers. Publishing needs no account, from the web, an HTTP API or a hosted MCP server. ([Read more](/details/anyshare.md)) `Freemium` `Free Plan` `Hosting` `API`
 - [Apache Airflow](https://airflow.apache.org/) - Platform for authoring and scheduling workflows as code. ([Read more](/details/apache-airflow.md)) `Open Source`
 - [Apache Kafka](https://kafka.apache.org/) - Distributed event streaming platform. ([Read more](/details/apache-kafka.md)) `Open Source`
 - [Appwrite](https://appwrite.io/) - Open-source backend platform with databases, auth, storage and functions. ([Read more](/details/appwrite.md)) `Open Source`
