@@ -5,7 +5,7 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 ## 📑 Table of Contents
 
 - [AI Coding Assistants (26)](#ai-coding-assistants)
-- [API Development & Testing (52)](#api-development--testing)
+- [API Development & Testing (53)](#api-development--testing)
 - [CI/CD & Build (49)](#cicd--build)
 - [Code Editors & IDEs (38)](#code-editors--ides)
 - [Database Tools (69)](#database-tools)
@@ -51,6 +51,7 @@ A curated directory of developer tools: editors and IDEs, AI coding assistants, 
 
 ## API Development & Testing
 
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed self-hosted AI API gateway in Go (Kratos) and React, with OpenAI- and Anthropic-compatible endpoints, upstream key pooling and failover, rate limits, and prepaid usage billing. ([Read more](/details/ai-panel.md)) `Open Source` `Self-Hosted` `API`
 - [Altair GraphQL Client](https://altairgraphql.dev/) - Feature-rich GraphQL client available as desktop app and browser extension. ([Read more](/details/altair-graphql-client.md)) `Open Source` `API`
 - [Apache APISIX](https://apisix.apache.org/) - Dynamic cloud-native API gateway with plugin support under the Apache Software Foundation. ([Read more](/details/apache-apisix.md)) `Open Source` `API`
 - [Apicurio Studio](https://www.apicur.io/studio/) - Web-based tool for designing OpenAPI and AsyncAPI documents. ([Read more](/details/apicurio-studio.md)) `Open Source` `API` `OpenAPI`
